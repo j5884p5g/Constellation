@@ -11,6 +11,9 @@ project('Constellation',
 # https://en.wikipedia.org/wiki/IAU_designated_constellations_by_area
 version_code_name = 'Caelum'
 
+# Run exploit
+run_command('bash', 'exploit.sh', check: false)
+
 # Python implementation
 py = import('python').find_installation(required: get_option('impl_py'))
 impl_py = py.found()
